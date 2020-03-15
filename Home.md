@@ -43,41 +43,11 @@
 * запустите push_swap в терминале введя аргументами числа для сортировки: ./push_swap 3 2 1
 * push_swap сообщит команды, необходимые для сортировки стека.
 
-`>> ARG=" 2 5 4 3 "`
-
-`>> ./checker $ARG`
-
-`pb`
-
-`ra`
-
-`pa`
-
-`KO`
-
-`>> ./checker $ARG`
-
-`pb`
-
-`sa`
-
-`rra`
-
-`pa`
-
-`OK`
-
-`>> ./push_swap $ARG`
-
-`pb`
-
-`sa`
-
-`rra`
-
-`pa`
+![Scene 1](https://github.com/GlobchanskyDenis/push_swap/blob/master/screenshot_1.png)
 
 Для удобства у обоих файлов есть флаги. Usage можно увидеть запустив файл без аргументов.
+
+![Scene 2](https://github.com/GlobchanskyDenis/push_swap/blob/master/screenshot_2.png)
 
 ## Какие критерии проекта?
 
@@ -102,3 +72,9 @@
 **ВНИМАНИЕ**, не запускайте этот алгоритм с большим количеством аргументов, он создан исключительно для демонстрации. Для демонстрации достаточно 6 - 7 аргументов. Очень медленно, используется много лишней памяти, но всегда минимальное количество операций.
 
 Для изменения алгоритма воспользуйтесь флагами.
+
+![Scene 3](https://github.com/GlobchanskyDenis/push_swap/blob/master/screenshot_3.png)
+
+![Scene 4](https://github.com/GlobchanskyDenis/push_swap/blob/master/screenshot_4.png)
+
+![Scene 5](https://github.com/GlobchanskyDenis/push_swap/blob/master/screenshot_5.png)
