@@ -78,3 +78,13 @@
 ![Scene 4](https://github.com/GlobchanskyDenis/push_swap/blob/master/screenshot_4.png)
 
 ![Scene 5](https://github.com/GlobchanskyDenis/push_swap/blob/master/screenshot_5.png)
+
+Для того чтобы проверить работу алгоритма, можно воспользоваться рандомом:
+
+> `ARG=ruby -e "puts (1..100).to_a.shuffle.join(' ')"\; ./push_swap $ARG | wc -l`
+
+> `ARG=ruby -e "puts (1..500).to_a.shuffle.join(' ')"; ./push_swap $ARG | wc -l`
+
+> `ARG=ruby -e "puts (1..500).to_a.shuffle.join(' ')"; ./push_swap $ARG | ./checker $ARG`
+
+**P.S github wiki не позволяет вывести символ косого одинарного апострофа, поэтому в последних трех строках нужно самостоятельно добавить эти символы (как на скриншотах)**
